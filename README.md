@@ -22,7 +22,7 @@ Es un ejercicio académico. Los resultados son una aproximación y pueden desvia
 
 ## Autor
 
-**Jonathan Tagua**  
+**Jonathan Tagua**
 Ingeniero Catastral y Geodesta (UDFJC) · Magíster en Planeación Urbana y Regional (PUJ)
 
 © 2026 Jonathan Tagua. Todos los derechos reservados. No se autoriza copiar, modificar ni redistribuir la herramienta o su código sin permiso del autor.
