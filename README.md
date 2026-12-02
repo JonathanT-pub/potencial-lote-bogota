@@ -6,7 +6,7 @@ La herramienta se comparte directamente con cada usuario mediante su enlace.
 
 ## Cómo funciona
 
-La página consulta en vivo los servicios públicos de la Secretaría Distrital de Planeación, la Unidad Administrativa Especial de Catastro Distrital y la Secretaría Distrital del Hábitat. Con esa información aplica las reglas de edificabilidad del tratamiento urbanístico de cada lote y calcula un número aproximado de unidades de vivienda.
+La página consulta en vivo los servicios públicos de la Secretaría Distrital de Planeación, la Unidad Administrativa Especial de Catastro Distrital, el Departamento Administrativo de la Defensoría del Espacio Público y la Secretaría Distrital del Hábitat. Con esa información aplica las reglas de edificabilidad del tratamiento urbanístico de cada lote y calcula un número aproximado de unidades de vivienda.
 
 Todo el cálculo ocurre en el navegador de quien la usa. La página no tiene servidor propio y no guarda ni envía información a terceros; los supuestos que cada usuario ajusta y los proyectos que carga para contrastar quedan solo en su navegador.
 
@@ -18,11 +18,12 @@ Es un ejercicio académico. Los resultados son una aproximación y pueden desvia
 
 - Secretaría Distrital de Planeación: norma urbana del POT (Decreto 555 de 2021) y unidades de planeamiento local.
 - Catastro Distrital: lotes, construcciones, manzanas y mapa de referencia.
+- Departamento Administrativo de la Defensoría del Espacio Público (DADEP): inventario de predios de uso público y fiscales del Distrito, para descartar los lotes que en realidad son espacio público.
 - Secretaría Distrital del Hábitat: proyectos de vivienda nueva con oferta disponible (Galería Inmobiliaria).
 
 ## Autor
 
-**Jonathan Tagua**
+**Jonathan Tagua**  
 Ingeniero Catastral y Geodesta (UDFJC) · Magíster en Planeación Urbana y Regional (PUJ)
 
 © 2026 Jonathan Tagua. Todos los derechos reservados. No se autoriza copiar, modificar ni redistribuir la herramienta o su código sin permiso del autor.
