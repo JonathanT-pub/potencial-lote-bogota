@@ -23,8 +23,8 @@ Es un ejercicio académico. Los resultados son una aproximación y pueden desvia
 - Secretaría Distrital de Planeación: norma urbana del POT (Decreto 555 de 2021) y unidades de planeamiento local.
 - Catastro Distrital: lotes, construcciones, manzanas y mapa de referencia.
 - Departamento Administrativo de la Defensoría del Espacio Público (DADEP): inventario de predios de uso público y fiscales del Distrito, para descartar los lotes que en realidad son espacio público.
-- Secretaría Distrital de Ambiente (SDA): estructura ecológica principal y determinantes ambientales (sistema hídrico, áreas protegidas, páramos, reserva Thomas van der Hammen, ronda del río Bogotá). Si su servidor no responde, se usan las mismas capas publicadas por la SDP o el IDIGER.
-- Instituto Distrital de Gestión de Riesgos y Cambio Climático (IDIGER): suelo de protección por riesgo, áreas de resiliencia climática y áreas con condición de riesgo por movimientos en masa, avenidas torrenciales e inundación. Si su servidor no responde, se usan las mismas capas del POT que publica la SDP.
+- Secretaría Distrital de Ambiente (SDA): estructura ecológica principal y determinantes ambientales (sistema hídrico, áreas protegidas, páramos, reserva Thomas van der Hammen, ronda del río Bogotá). Si su servidor no responde, el sistema hídrico se toma del IDIGER.
+- Instituto Distrital de Gestión de Riesgos y Cambio Climático (IDIGER): suelo de protección por riesgo, áreas de resiliencia climática y áreas con condición de riesgo por movimientos en masa, avenidas torrenciales e inundación. Si su servidor no responde, se usan las mismas capas del POT que publica la SDP, y el suelo de protección por riesgo se toma de las áreas de resiliencia climática de la SDA, que según el artículo 32 del Decreto 555 de 2021 son las mismas áreas. Las áreas con condición de riesgo solo generan una advertencia, así que si ninguna de las dos entidades las publica en el momento de preparar los datos, las cifras no cambian.
 - Secretaría Distrital del Hábitat: proyectos de vivienda nueva con oferta disponible (Galería Inmobiliaria).
 
 ## Autor
