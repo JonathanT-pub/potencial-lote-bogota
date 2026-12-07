@@ -24,7 +24,7 @@ Es un ejercicio académico. Los resultados son una aproximación y pueden desvia
 - Catastro Distrital: lotes, construcciones, manzanas y mapa de referencia.
 - Departamento Administrativo de la Defensoría del Espacio Público (DADEP): inventario de predios de uso público y fiscales del Distrito, para descartar los lotes que en realidad son espacio público.
 - Secretaría Distrital de Ambiente (SDA): estructura ecológica principal y determinantes ambientales (sistema hídrico, áreas protegidas, páramos, reserva Thomas van der Hammen, ronda del río Bogotá). Si su servidor no responde, se usan las mismas capas publicadas por la SDP o el IDIGER.
-- Instituto Distrital de Gestión de Riesgos y Cambio Climático (IDIGER): suelo de protección por riesgo, áreas de resiliencia climática y áreas con condición de riesgo por movimientos en masa, avenidas torrenciales e inundación.
+- Instituto Distrital de Gestión de Riesgos y Cambio Climático (IDIGER): suelo de protección por riesgo, áreas de resiliencia climática y áreas con condición de riesgo por movimientos en masa, avenidas torrenciales e inundación. Si su servidor no responde, se usan las mismas capas del POT que publica la SDP.
 - Secretaría Distrital del Hábitat: proyectos de vivienda nueva con oferta disponible (Galería Inmobiliaria).
 
 ## Autor
