@@ -1,10 +1,10 @@
 # Potencial de desarrollo por lote · Bogotá
 
-![Potencial de desarrollo por lote · Bogotá: título de la herramienta y mapa de las UPL coloreadas por lotes por hectárea](vista-previa.png)
+[![Potencial de desarrollo por lote · Bogotá: título de la herramienta y mapa de las UPL coloreadas por lotes por hectárea](vista-previa.png)](https://jonathant-pub.github.io/potencial-lote-bogota/)
 
 Herramienta web que estima el potencial de vivienda de cada lote catastral de Bogotá según el Plan de Ordenamiento Territorial (Decreto 555 de 2021). La consulta se puede hacer para una UPL completa o para un área dibujada de hasta unos 60.000 lotes, que puede abarcar varias UPL.
 
-La herramienta se comparte directamente con cada usuario mediante su enlace.
+**Abrir la herramienta:** [https://jonathant-pub.github.io/potencial-lote-bogota/](https://jonathant-pub.github.io/potencial-lote-bogota/)
 
 ## Cómo funciona
 
