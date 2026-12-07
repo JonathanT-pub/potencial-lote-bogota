@@ -8,6 +8,8 @@ La herramienta se comparte directamente con cada usuario mediante su enlace.
 
 La página consulta en vivo los servicios públicos de la Secretaría Distrital de Planeación, la Unidad Administrativa Especial de Catastro Distrital, el Departamento Administrativo de la Defensoría del Espacio Público y la Secretaría Distrital del Hábitat. Con esa información aplica las reglas de edificabilidad del tratamiento urbanístico de cada lote y calcula un número aproximado de unidades de vivienda.
 
+La información de Catastro, la norma de la SDP y el inventario del DADEP se descargan de sus servicios públicos de forma periódica y se guardan en este repositorio, ya medidos lote por lote (archivos `datos-UPLxx.bin`, uno por UPL, y el índice `datos-indice.json`). Así el análisis tarda segundos y el área dibujada puede llegar a unos 60.000 lotes. La vivienda en venta de la Secretaría del Hábitat se sigue consultando en vivo, porque cambia cada mes. La fecha de los datos aparece en la página y en el informe.
+
 Todo el cálculo ocurre en el navegador de quien la usa. La página no tiene servidor propio y no guarda ni envía información a terceros; los supuestos que cada usuario ajusta y los proyectos que carga para contrastar quedan solo en su navegador.
 
 ## Alcance
